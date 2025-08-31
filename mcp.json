@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "musicbrainz": {
+      "command": "python",
+      "args": ["servers/musicbrainz_server.py"],
+      "transport": "stdio"
+    }
+  }
+}
